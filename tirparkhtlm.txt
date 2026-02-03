@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kocaeli Körfez Açık Depo & TIR Park</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background:#f4f4f4; }
+        header { background:#1e2a38; color:white; padding:30px; text-align:center; }
+        section { padding:30px; }
+        h2 { color:#1e2a38; }
+        .card {
+            background:white; padding:20px; margin:15px 0;
+            border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+        .buttons a{
+            display:inline-block; margin:10px 10px 10px 0;
+            padding:12px 20px; border-radius:6px;
+            text-decoration:none; color:white; font-weight:bold;
+        }
+        .call{ background:#007bff; }
+        .wa{ background:#25D366; }
+        iframe{ width:100%; height:350px; border:0; border-radius:8px; }
+        footer{ background:#1e2a38; color:white; text-align:center; padding:20px; }
+        a.mail{ color:#1e2a38; font-weight:bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kocaeli Körfez Açık Depo & TIR Park Alanı</h1>
+    <p>Geniş, güvenli ve ulaşımı kolay açık depolama ve TIR park hizmeti</p>
+
+    <div class="buttons">
+        <a class="call" href="tel:+905321781001">📞 Hemen Ara</a>
+        <a class="wa" href="https://wa.me/905321781001" target="_blank">💬 WhatsApp</a>
+    </div>
+</header>
+
+<section>
+    <h2>Hizmetlerimiz</h2>
+
+    <div class="card">
+        <h3>🚛 TIR Park Alanı</h3>
+        <p>Kısa ve uzun süreli TIR ve kamyon park hizmeti.</p>
+    </div>
+
+    <div class="card">
+        <h3>📦 Açık Depolama</h3>
+        <p>İnşaat malzemesi, konteyner, makine ve ekipman depolama alanı.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏗️ Stok Sahası</h3>
+        <p>Şantiye ve firma stoklarınız için geniş açık alan.</p>
+    </div>
+
+    <div class="card">
+        <h3>🔒 Güvenli Alan</h3>
+        <p>Kontrollü giriş çıkış ve düzenli saha yapısı.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Konumumuz</h2>
+    <p>📍 Şemsettin Köyü, Körfez / Kocaeli</p>
+
+    <iframe 
+        src="https://maps.google.com/maps?q=Şemsettin%20Köyü%20Körfez%20Kocaeli&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+</section>
+
+<section>
+    <h2>İletişim</h2>
+    <p>
+        📞 0532 178 10 01<br>
+        📧 <a class="mail" href="mailto:Mehmet.gulsan@icloud.com">Mehmet.gulsan@icloud.com</a><br>
+        📍 Şemsettin Köyü, Körfez / Kocaeli
+    </p>
+</section>
+
+<footer>
+    © 2026 Kocaeli Körfez Açık Depo & TIR Park Hizmeti
+</footer>
+
+</body>
+</html>
